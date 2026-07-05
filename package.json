@@ -1,0 +1,17 @@
+{
+  "name": "tg-wa-bio-checker",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --max-old-space-size=450 index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=22.x"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "moment-timezone": "^0.5.45",
+    "node-telegram-bot-api": "^0.66.0",
+    "pino": "^9.1.0"
+  }
+}
